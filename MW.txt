@@ -1,0 +1,736 @@
+PS C:\Users\Алексей\PulseVisuals> .\gradlew.bat --stop
+Stopping Daemon(s)
+1 Daemon stopped
+PS C:\Users\Алексей\PulseVisuals> .\gradlew.bat --refresh-dependencies
+Starting a Gradle Daemon, 1 stopped Daemon could not be reused, use --status for details
+
+> Configure project :
+Fabric Loom: 1.8.11
+Refresh dependencies is in use, loom will be significantly slower.
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Using of the official minecraft mappings is at your own risk!
+Please make sure to read and understand the following license:
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+# (c) 2020 Microsoft Corporation. These mappings are provided "as-is" and you bear the risk of using them. You may copy and use the mappings for development purposes, but you may not redistribute the mappings complete and unmodified. Microsoft makes no warranties, express or implied, with respect to the mappings provided here.  Use and modification of this document or the source code (in any form) of Minecraft: Java Edition is governed by the Minecraft End User License Agreement available at https://account.mojang.com/documents/minecraft_eula.
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+:remapping 45 mods from modImplementation (java-api)
+:remapping 45 mods from modImplementation (java-runtime)
+
+> Task :help
+
+Welcome to Gradle 8.14.4.
+
+To run a build, run gradlew <task> ...
+
+To see a list of available tasks, run gradlew tasks
+
+To see more detail about a task, run gradlew help --task <task>
+
+To see a list of command-line options, run gradlew --help
+
+For more detail on using Gradle, see https://docs.gradle.org/8.14.4/userguide/command_line_interface.html
+
+For troubleshooting, visit https://help.gradle.org
+
+[Incubating] Problems report is available at: file:///C:/Users/%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B5%D0%B9/PulseVisuals/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.14.4/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 50s
+1 actionable task: 1 executed
+PS C:\Users\Алексей\PulseVisuals> .\gradlew.bat clean build
+
+> Configure project :
+Fabric Loom: 1.8.11
+
+> Task :compileJava
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\mixin\ClientPlayerInteractionMixin.java:14: error: Mixin has no targets
+@Mixin(ClientPlayerInteractionManager.class)
+^
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\mixin\WorldRendererMixin.java:12: error: Mixin has no targets
+@Mixin(WorldRenderer.class)
+^
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\event\ClientEventHandler.java:5: error: cannot find symbol
+import net.minecraft.client.MinecraftClient;
+                           ^
+  symbol:   class MinecraftClient
+  location: package net.minecraft.client
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\event\ClientEventHandler.java:8: error: cannot find symbol
+    private final MinecraftClient client;
+                  ^
+  symbol:   class MinecraftClient
+  location: class ClientEventHandler
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\event\ClientEventHandler.java:14: error: cannot find symbol
+    public void onClientTick(MinecraftClient client) {
+                             ^
+  symbol:   class MinecraftClient
+  location: class ClientEventHandler
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\util\RenderUtils.java:3: error: package net.minecraft.client.render does not exist
+import net.minecraft.client.render.VertexConsumer;
+                                  ^
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\util\RenderUtils.java:4: error: package net.minecraft.client.util.math does not exist
+import net.minecraft.client.util.math.MatrixStack;
+                                     ^
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\util\RenderUtils.java:5: error: package net.minecraft.util.math does not exist
+import net.minecraft.util.math.Matrix4f;
+                              ^
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\util\RenderUtils.java:6: error: package net.minecraft.util.math does not exist
+import net.minecraft.util.math.Vec3d;
+                              ^
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\util\RenderUtils.java:15: error: cannot find symbol
+    public static void drawLine(VertexConsumer vertexConsumer, Matrix4f matrix, 
+                                ^
+  symbol:   class VertexConsumer
+  location: class RenderUtils
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\util\RenderUtils.java:16: error: cannot find symbol
+                               Vec3d start, Vec3d end, int color) {
+                               ^
+  symbol:   class Vec3d
+  location: class RenderUtils
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\util\RenderUtils.java:16: error: cannot find symbol
+                               Vec3d start, Vec3d end, int color) {
+                                            ^
+  symbol:   class Vec3d
+  location: class RenderUtils
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\util\RenderUtils.java:37: error: cannot find symbol
+    public static void drawBox(VertexConsumer vertexConsumer, Matrix4f matrix, 
+                               ^
+  symbol:   class VertexConsumer
+  location: class RenderUtils
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\util\RenderUtils.java:38: error: cannot find symbol
+                              Vec3d min, Vec3d max, int color) {
+                              ^
+  symbol:   class Vec3d
+  location: class RenderUtils
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\util\RenderUtils.java:38: error: cannot find symbol
+                              Vec3d min, Vec3d max, int color) {
+                                         ^
+  symbol:   class Vec3d
+  location: class RenderUtils
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\DamageNumber.java:3: error: package net.minecraft.util.math does not exist
+import net.minecraft.util.math.Vec3d;
+                              ^
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\DamageNumber.java:6: error: cannot find symbol
+    private final Vec3d position;
+                  ^
+  symbol:   class Vec3d
+  location: class DamageNumber
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\DamageNumber.java:24: error: cannot find symbol
+    public DamageNumber(Vec3d position, float damage, DamageType damageType) {
+                        ^
+  symbol:   class Vec3d
+  location: class DamageNumber
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\DamageNumber.java:38: error: cannot find symbol
+    public Vec3d getPosition() {
+           ^
+  symbol:   class Vec3d
+  location: class DamageNumber
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\DamageNumberRenderer.java:4: error: cannot find symbol
+import net.minecraft.client.MinecraftClient;
+                           ^
+  symbol:   class MinecraftClient
+  location: package net.minecraft.client
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\DamageNumberRenderer.java:5: error: package net.minecraft.client.render does not exist
+import net.minecraft.client.render.Camera;
+                                  ^
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\DamageNumberRenderer.java:6: error: package net.minecraft.client.render does not exist
+import net.minecraft.client.render.VertexConsumerProvider;
+                                  ^
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\DamageNumberRenderer.java:7: error: package net.minecraft.text does not exist
+import net.minecraft.text.Text;
+                         ^
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\DamageNumberRenderer.java:8: error: package net.minecraft.util.math does not exist
+import net.minecraft.util.math.Vec3d;
+                              ^
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\DamageNumberRenderer.java:16: error: cannot find symbol
+    public void addDamageNumber(Vec3d position, float damage, boolean isCritical) {
+                                ^
+  symbol:   class Vec3d
+  location: class DamageNumberRenderer
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\DamageNumberRenderer.java:23: error: cannot find symbol
+    public void addHealNumber(Vec3d position, float amount) {
+                              ^
+  symbol:   class Vec3d
+  location: class DamageNumberRenderer
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\DamageNumberRenderer.java:44: error: cannot find symbol
+    private void renderDamageNumber(DamageNumber damageNum, MinecraftClient client, Vec3d cameraPos, VertexConsumerProvider consumers) {
+                                                            ^
+  symbol:   class MinecraftClient
+  location: class DamageNumberRenderer
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\DamageNumberRenderer.java:44: error: cannot find symbol
+    private void renderDamageNumber(DamageNumber damageNum, MinecraftClient client, Vec3d cameraPos, VertexConsumerProvider consumers) {
+                                                                                    ^
+  symbol:   class Vec3d
+  location: class DamageNumberRenderer
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\DamageNumberRenderer.java:44: error: cannot find symbol
+    private void renderDamageNumber(DamageNumber damageNum, MinecraftClient client, Vec3d cameraPos, VertexConsumerProvider consumers) {
+                                                                                                     ^
+  symbol:   class VertexConsumerProvider
+  location: class DamageNumberRenderer
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\HitParticle.java:3: error: package net.minecraft.util.math does not exist
+import net.minecraft.util.math.Vec3d;
+                              ^
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\HitParticle.java:6: error: cannot find symbol
+    private final Vec3d position;
+                  ^
+  symbol:   class Vec3d
+  location: class HitParticle
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\HitParticle.java:7: error: cannot find symbol
+    private final Vec3d velocity;
+                  ^
+  symbol:   class Vec3d
+  location: class HitParticle
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\HitParticle.java:14: error: cannot find symbol
+    public HitParticle(Vec3d position, Vec3d velocity, int maxLifetime, int color, float scale, boolean isCritical) {
+                       ^
+  symbol:   class Vec3d
+  location: class HitParticle
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\HitParticle.java:14: error: cannot find symbol
+    public HitParticle(Vec3d position, Vec3d velocity, int maxLifetime, int color, float scale, boolean isCritical) {
+                                       ^
+  symbol:   class Vec3d
+  location: class HitParticle
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\HitParticle.java:30: error: cannot find symbol
+    public Vec3d getPosition() {
+           ^
+  symbol:   class Vec3d
+  location: class HitParticle
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\HitParticleRenderer.java:4: error: cannot find symbol
+import net.minecraft.client.MinecraftClient;
+                           ^
+  symbol:   class MinecraftClient
+  location: package net.minecraft.client
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\HitParticleRenderer.java:5: error: package net.minecraft.client.render does not exist
+import net.minecraft.client.render.VertexConsumerProvider;
+                                  ^
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\HitParticleRenderer.java:6: error: package net.minecraft.client.render.model.json does not exist
+import net.minecraft.client.render.model.json.ModelTransformationMode;
+                                             ^
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\HitParticleRenderer.java:7: error: package net.minecraft.client.util.math does not exist
+import net.minecraft.client.util.math.MatrixStack;
+                                     ^
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\HitParticleRenderer.java:8: error: package net.minecraft.entity does not exist
+import net.minecraft.entity.Entity;
+                           ^
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\HitParticleRenderer.java:9: error: package net.minecraft.util.math does not exist
+import net.minecraft.util.math.Vec3d;
+                              ^
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\HitParticleRenderer.java:19: error: cannot find symbol
+    public void addHitParticle(Vec3d position, boolean isCritical) {
+                               ^
+  symbol:   class Vec3d
+  location: class HitParticleRenderer
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\HitParticleRenderer.java:52: error: cannot find symbol
+    private void renderParticle(HitParticle particle, MinecraftClient client, VertexConsumerProvider vertexConsumers, Matrix4f positionMatrix) {
+                                                      ^
+  symbol:   class MinecraftClient
+  location: class HitParticleRenderer
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\HitParticleRenderer.java:52: error: cannot find symbol
+    private void renderParticle(HitParticle particle, MinecraftClient client, VertexConsumerProvider vertexConsumers, Matrix4f positionMatrix) {
+                                                                              ^
+  symbol:   class VertexConsumerProvider
+  location: class HitParticleRenderer
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\TargetHUD.java:3: error: cannot find symbol
+import net.minecraft.client.MinecraftClient;
+                           ^
+  symbol:   class MinecraftClient
+  location: package net.minecraft.client
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\TargetHUD.java:4: error: package net.minecraft.entity does not exist
+import net.minecraft.entity.Entity;
+                           ^
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\TargetHUD.java:5: error: package net.minecraft.entity does not exist
+import net.minecraft.entity.LivingEntity;
+                           ^
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\TargetHUD.java:6: error: package net.minecraft.entity.player does not exist
+import net.minecraft.entity.player.PlayerEntity;
+                                  ^
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\TargetHUD.java:7: error: package net.minecraft.util.hit does not exist
+import net.minecraft.util.hit.EntityHitResult;
+                             ^
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\TargetHUD.java:8: error: package net.minecraft.util.hit does not exist
+import net.minecraft.util.hit.HitResult;
+                             ^
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\TargetHUD.java:9: error: package net.minecraft.util.math does not exist
+import net.minecraft.util.math.Vec3d;
+                              ^
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\TargetHUD.java:12: error: cannot find symbol
+    private LivingEntity targetEntity = null;
+            ^
+  symbol:   class LivingEntity
+  location: class TargetHUD
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\TargetHUD.java:16: error: cannot find symbol
+    public void updateTarget(PlayerEntity player) {
+                             ^
+  symbol:   class PlayerEntity
+  location: class TargetHUD
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\TargetHUD.java:26: error: cannot find symbol
+    private void performRaycast(PlayerEntity player) {
+                                ^
+  symbol:   class PlayerEntity
+  location: class TargetHUD
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\TargetHUD.java:45: error: cannot find symbol
+    public LivingEntity getTarget() {
+           ^
+  symbol:   class LivingEntity
+  location: class TargetHUD
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\TrajectoryRenderer.java:4: error: cannot find symbol
+import net.minecraft.client.MinecraftClient;
+                           ^
+  symbol:   class MinecraftClient
+  location: package net.minecraft.client
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\TrajectoryRenderer.java:5: error: package net.minecraft.entity.projectile does not exist
+import net.minecraft.entity.projectile.ProjectileEntity;
+                                      ^
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\TrajectoryRenderer.java:6: error: cannot find symbol
+import net.minecraft.world.World;
+                          ^
+  symbol:   class World
+  location: package net.minecraft.world
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\TrajectoryRenderer.java:7: error: package net.minecraft.entity.player does not exist
+import net.minecraft.entity.player.PlayerEntity;
+                                  ^
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\TrajectoryRenderer.java:8: error: package net.minecraft.util.math does not exist
+import net.minecraft.util.math.Vec3d;
+                              ^
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\TrajectoryRenderer.java:14: error: cannot find symbol
+    private final List<Vec3d> trajectoryPoints = new ArrayList<>();
+                       ^
+  symbol:   class Vec3d
+  location: class TrajectoryRenderer
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\TrajectoryRenderer.java:15: error: cannot find symbol
+    private ProjectileEntity currentProjectile = null;
+            ^
+  symbol:   class ProjectileEntity
+  location: class TrajectoryRenderer
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\TrajectoryRenderer.java:19: error: cannot find symbol
+    public void update(World world, PlayerEntity player) {
+                       ^
+  symbol:   class World
+  location: class TrajectoryRenderer
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\TrajectoryRenderer.java:19: error: cannot find symbol
+    public void update(World world, PlayerEntity player) {
+                                    ^
+  symbol:   class PlayerEntity
+  location: class TrajectoryRenderer
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\TrajectoryRenderer.java:47: error: cannot find symbol
+    private void predictTrajectory(ProjectileEntity projectile) {
+                                   ^
+  symbol:   class ProjectileEntity
+  location: class TrajectoryRenderer
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\TrajectoryRenderer.java:70: error: cannot find symbol
+    public List<Vec3d> getTrajectoryPoints() {
+                ^
+  symbol:   class Vec3d
+  location: class TrajectoryRenderer
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\mixin\ClientPlayerInteractionMixin.java:4: error: package net.minecraft.client.network does not exist
+import net.minecraft.client.network.ClientPlayerInteractionManager;
+                                   ^
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\mixin\ClientPlayerInteractionMixin.java:5: error: package net.minecraft.entity does not exist
+import net.minecraft.entity.Entity;
+                           ^
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\mixin\ClientPlayerInteractionMixin.java:6: error: package net.minecraft.entity does not exist
+import net.minecraft.entity.LivingEntity;
+                           ^
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\mixin\ClientPlayerInteractionMixin.java:7: error: package net.minecraft.util.math does not exist
+import net.minecraft.util.math.BlockPos;
+                              ^
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\mixin\ClientPlayerInteractionMixin.java:8: error: package net.minecraft.util.math does not exist
+import net.minecraft.util.math.Vec3d;
+                              ^
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\mixin\ClientPlayerInteractionMixin.java:18: error: cannot find symbol
+    private void onAttackEntity(Entity entity, CallbackInfoReturnable<Boolean> cir) {
+                                ^
+  symbol:   class Entity
+  location: class ClientPlayerInteractionMixin
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\mixin\ClientPlayerInteractionMixin.java:37: error: cannot find symbol
+    private void onBreakBlock(BlockPos pos, CallbackInfoReturnable<Boolean> cir) {
+                              ^
+  symbol:   class BlockPos
+  location: class ClientPlayerInteractionMixin
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\mixin\ClientPlayerInteractionMixin.java:44: error: cannot find symbol
+    private boolean checkIfCritical(LivingEntity entity) {
+                                    ^
+  symbol:   class LivingEntity
+  location: class ClientPlayerInteractionMixin
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\mixin\WorldRendererMixin.java:4: error: package net.minecraft.client.render does not exist
+import net.minecraft.client.render.WorldRenderer;
+                                  ^
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\mixin\WorldRendererMixin.java:5: error: package net.minecraft.client.render does not exist
+import net.minecraft.client.render.Camera;
+                                  ^
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\mixin\WorldRendererMixin.java:6: error: package net.minecraft.client.util.math does not exist
+import net.minecraft.client.util.math.MatrixStack;
+                                     ^
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\mixin\WorldRendererMixin.java:16: error: cannot find symbol
+    private void onRender(float tickDelta, long limitTime, boolean renderBlockOutline, Camera camera, CallbackInfo ci) {
+                                                                                       ^
+  symbol:   class Camera
+  location: class WorldRendererMixin
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\mixin\ClientPlayerInteractionMixin.java:14: error: cannot find symbol
+@Mixin(ClientPlayerInteractionManager.class)
+       ^
+  symbol: class ClientPlayerInteractionManager
+C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\mixin\WorldRendererMixin.java:12: error: cannot find symbol
+@Mixin(WorldRenderer.class)
+       ^
+  symbol: class WorldRenderer
+80 errors
+
+> Task :compileJava FAILED
+
+[Incubating] Problems report is available at: file:///C:/Users/%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B5%D0%B9/PulseVisuals/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileJava'.
+> Compilation failed; see the compiler output below.
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\mixin\ClientPlayerInteractionMixin.java:14: error: Mixin has no targets
+  @Mixin(ClientPlayerInteractionManager.class)
+  ^
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\mixin\WorldRendererMixin.java:12: error: Mixin has no targets
+  @Mixin(WorldRenderer.class)
+  ^
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\event\ClientEventHandler.java:5: error: cannot find symbol
+  import net.minecraft.client.MinecraftClient;
+                             ^
+    symbol:   class MinecraftClient
+    location: package net.minecraft.client
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\event\ClientEventHandler.java:8: error: cannot find symbol
+      private final MinecraftClient client;
+                    ^
+    symbol:   class MinecraftClient
+    location: class ClientEventHandler
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\event\ClientEventHandler.java:14: error: cannot find symbol
+      public void onClientTick(MinecraftClient client) {
+                               ^
+    symbol:   class MinecraftClient
+    location: class ClientEventHandler
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\util\RenderUtils.java:15: error: cannot find symbol
+      public static void drawLine(VertexConsumer vertexConsumer, Matrix4f matrix, 
+                                  ^
+    symbol:   class VertexConsumer
+    location: class RenderUtils
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\util\RenderUtils.java:16: error: cannot find symbol
+                                 Vec3d start, Vec3d end, int color) {
+                                 ^
+    symbol:   class Vec3d
+    location: class RenderUtils
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\util\RenderUtils.java:16: error: cannot find symbol
+                                 Vec3d start, Vec3d end, int color) {
+                                              ^
+    symbol:   class Vec3d
+    location: class RenderUtils
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\util\RenderUtils.java:37: error: cannot find symbol
+      public static void drawBox(VertexConsumer vertexConsumer, Matrix4f matrix, 
+                                 ^
+    symbol:   class VertexConsumer
+    location: class RenderUtils
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\util\RenderUtils.java:38: error: cannot find symbol
+                                Vec3d min, Vec3d max, int color) {
+                                ^
+    symbol:   class Vec3d
+    location: class RenderUtils
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\util\RenderUtils.java:38: error: cannot find symbol
+                                Vec3d min, Vec3d max, int color) {
+                                           ^
+    symbol:   class Vec3d
+    location: class RenderUtils
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\DamageNumber.java:6: error: cannot find symbol
+      private final Vec3d position;
+                    ^
+    symbol:   class Vec3d
+    location: class DamageNumber
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\DamageNumber.java:24: error: cannot find symbol
+      public DamageNumber(Vec3d position, float damage, DamageType damageType) {
+                          ^
+    symbol:   class Vec3d
+    location: class DamageNumber
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\DamageNumber.java:38: error: cannot find symbol
+      public Vec3d getPosition() {
+             ^
+    symbol:   class Vec3d
+    location: class DamageNumber
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\DamageNumberRenderer.java:4: error: cannot find symbol
+  import net.minecraft.client.MinecraftClient;
+                             ^
+    symbol:   class MinecraftClient
+    location: package net.minecraft.client
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\DamageNumberRenderer.java:16: error: cannot find symbol
+      public void addDamageNumber(Vec3d position, float damage, boolean isCritical) {
+                                  ^
+    symbol:   class Vec3d
+    location: class DamageNumberRenderer
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\DamageNumberRenderer.java:23: error: cannot find symbol
+      public void addHealNumber(Vec3d position, float amount) {
+                                ^
+    symbol:   class Vec3d
+    location: class DamageNumberRenderer
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\DamageNumberRenderer.java:44: error: cannot find symbol
+      private void renderDamageNumber(DamageNumber damageNum, MinecraftClient client, Vec3d cameraPos, VertexConsumerProvider consumers) {
+                                                              ^
+    symbol:   class MinecraftClient
+    location: class DamageNumberRenderer
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\DamageNumberRenderer.java:44: error: cannot find symbol
+      private void renderDamageNumber(DamageNumber damageNum, MinecraftClient client, Vec3d cameraPos, VertexConsumerProvider consumers) {
+                                                                                      ^
+    symbol:   class Vec3d
+    location: class DamageNumberRenderer
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\DamageNumberRenderer.java:44: error: cannot find symbol
+      private void renderDamageNumber(DamageNumber damageNum, MinecraftClient client, Vec3d cameraPos, VertexConsumerProvider consumers) {
+                                                                                                       ^
+    symbol:   class VertexConsumerProvider
+    location: class DamageNumberRenderer
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\HitParticle.java:6: error: cannot find symbol
+      private final Vec3d position;
+                    ^
+    symbol:   class Vec3d
+    location: class HitParticle
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\HitParticle.java:7: error: cannot find symbol
+      private final Vec3d velocity;
+                    ^
+    symbol:   class Vec3d
+    location: class HitParticle
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\HitParticle.java:14: error: cannot find symbol
+      public HitParticle(Vec3d position, Vec3d velocity, int maxLifetime, int color, float scale, boolean isCritical) {
+                         ^
+    symbol:   class Vec3d
+    location: class HitParticle
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\HitParticle.java:14: error: cannot find symbol
+      public HitParticle(Vec3d position, Vec3d velocity, int maxLifetime, int color, float scale, boolean isCritical) {
+                                         ^
+    symbol:   class Vec3d
+    location: class HitParticle
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\HitParticle.java:30: error: cannot find symbol
+      public Vec3d getPosition() {
+             ^
+    symbol:   class Vec3d
+    location: class HitParticle
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\HitParticleRenderer.java:4: error: cannot find symbol
+  import net.minecraft.client.MinecraftClient;
+                             ^
+    symbol:   class MinecraftClient
+    location: package net.minecraft.client
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\HitParticleRenderer.java:19: error: cannot find symbol
+      public void addHitParticle(Vec3d position, boolean isCritical) {
+                                 ^
+    symbol:   class Vec3d
+    location: class HitParticleRenderer
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\HitParticleRenderer.java:52: error: cannot find symbol
+      private void renderParticle(HitParticle particle, MinecraftClient client, VertexConsumerProvider vertexConsumers, Matrix4f positionMatrix) {
+                                                        ^
+    symbol:   class MinecraftClient
+    location: class HitParticleRenderer
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\HitParticleRenderer.java:52: error: cannot find symbol
+      private void renderParticle(HitParticle particle, MinecraftClient client, VertexConsumerProvider vertexConsumers, Matrix4f positionMatrix) {
+                                                                                ^
+    symbol:   class VertexConsumerProvider
+    location: class HitParticleRenderer
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\TargetHUD.java:3: error: cannot find symbol
+  import net.minecraft.client.MinecraftClient;
+                             ^
+    symbol:   class MinecraftClient
+    location: package net.minecraft.client
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\TargetHUD.java:12: error: cannot find symbol
+      private LivingEntity targetEntity = null;
+              ^
+    symbol:   class LivingEntity
+    location: class TargetHUD
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\TargetHUD.java:16: error: cannot find symbol
+      public void updateTarget(PlayerEntity player) {
+                               ^
+    symbol:   class PlayerEntity
+    location: class TargetHUD
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\TargetHUD.java:26: error: cannot find symbol
+      private void performRaycast(PlayerEntity player) {
+                                  ^
+    symbol:   class PlayerEntity
+    location: class TargetHUD
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\TargetHUD.java:45: error: cannot find symbol
+      public LivingEntity getTarget() {
+             ^
+    symbol:   class LivingEntity
+    location: class TargetHUD
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\TrajectoryRenderer.java:4: error: cannot find symbol
+  import net.minecraft.client.MinecraftClient;
+                             ^
+    symbol:   class MinecraftClient
+    location: package net.minecraft.client
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\TrajectoryRenderer.java:6: error: cannot find symbol
+  import net.minecraft.world.World;
+                            ^
+    symbol:   class World
+    location: package net.minecraft.world
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\TrajectoryRenderer.java:14: error: cannot find symbol
+      private final List<Vec3d> trajectoryPoints = new ArrayList<>();
+                         ^
+    symbol:   class Vec3d
+    location: class TrajectoryRenderer
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\TrajectoryRenderer.java:15: error: cannot find symbol
+      private ProjectileEntity currentProjectile = null;
+              ^
+    symbol:   class ProjectileEntity
+    location: class TrajectoryRenderer
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\TrajectoryRenderer.java:19: error: cannot find symbol
+      public void update(World world, PlayerEntity player) {
+                         ^
+    symbol:   class World
+    location: class TrajectoryRenderer
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\TrajectoryRenderer.java:19: error: cannot find symbol
+      public void update(World world, PlayerEntity player) {
+                                      ^
+    symbol:   class PlayerEntity
+    location: class TrajectoryRenderer
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\TrajectoryRenderer.java:47: error: cannot find symbol
+      private void predictTrajectory(ProjectileEntity projectile) {
+                                     ^
+    symbol:   class ProjectileEntity
+    location: class TrajectoryRenderer
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\TrajectoryRenderer.java:70: error: cannot find symbol
+      public List<Vec3d> getTrajectoryPoints() {
+                  ^
+    symbol:   class Vec3d
+    location: class TrajectoryRenderer
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\mixin\ClientPlayerInteractionMixin.java:18: error: cannot find symbol
+      private void onAttackEntity(Entity entity, CallbackInfoReturnable<Boolean> cir) {
+                                  ^
+    symbol:   class Entity
+    location: class ClientPlayerInteractionMixin
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\mixin\ClientPlayerInteractionMixin.java:37: error: cannot find symbol
+      private void onBreakBlock(BlockPos pos, CallbackInfoReturnable<Boolean> cir) {
+                                ^
+    symbol:   class BlockPos
+    location: class ClientPlayerInteractionMixin
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\mixin\ClientPlayerInteractionMixin.java:44: error: cannot find symbol
+      private boolean checkIfCritical(LivingEntity entity) {
+                                      ^
+    symbol:   class LivingEntity
+    location: class ClientPlayerInteractionMixin
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\mixin\WorldRendererMixin.java:16: error: cannot find symbol
+      private void onRender(float tickDelta, long limitTime, boolean renderBlockOutline, Camera camera, CallbackInfo ci) {
+                                                                                         ^
+    symbol:   class Camera
+    location: class WorldRendererMixin
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\mixin\ClientPlayerInteractionMixin.java:14: error: cannot find symbol
+  @Mixin(ClientPlayerInteractionManager.class)
+         ^
+    symbol: class ClientPlayerInteractionManager
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\mixin\WorldRendererMixin.java:12: error: cannot find symbol
+  @Mixin(WorldRenderer.class)
+         ^
+    symbol: class WorldRenderer
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\util\RenderUtils.java:3: error: package net.minecraft.client.render does not exist
+  import net.minecraft.client.render.VertexConsumer;
+                                    ^
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\util\RenderUtils.java:4: error: package net.minecraft.client.util.math does not exist
+  import net.minecraft.client.util.math.MatrixStack;
+                                       ^
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\util\RenderUtils.java:5: error: package net.minecraft.util.math does not exist
+  import net.minecraft.util.math.Matrix4f;
+                                ^
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\util\RenderUtils.java:6: error: package net.minecraft.util.math does not exist
+  import net.minecraft.util.math.Vec3d;
+                                ^
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\DamageNumber.java:3: error: package net.minecraft.util.math does not exist
+  import net.minecraft.util.math.Vec3d;
+                                ^
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\DamageNumberRenderer.java:5: error: package net.minecraft.client.render does not exist
+  import net.minecraft.client.render.Camera;
+                                    ^
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\DamageNumberRenderer.java:6: error: package net.minecraft.client.render does not exist
+  import net.minecraft.client.render.VertexConsumerProvider;
+                                    ^
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\DamageNumberRenderer.java:7: error: package net.minecraft.text does not exist
+  import net.minecraft.text.Text;
+                           ^
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\DamageNumberRenderer.java:8: error: package net.minecraft.util.math does not exist
+  import net.minecraft.util.math.Vec3d;
+                                ^
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\HitParticle.java:3: error: package net.minecraft.util.math does not exist
+  import net.minecraft.util.math.Vec3d;
+                                ^
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\HitParticleRenderer.java:5: error: package net.minecraft.client.render does not exist
+  import net.minecraft.client.render.VertexConsumerProvider;
+                                    ^
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\HitParticleRenderer.java:6: error: package net.minecraft.client.render.model.json does not exist
+  import net.minecraft.client.render.model.json.ModelTransformationMode;
+                                               ^
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\HitParticleRenderer.java:7: error: package net.minecraft.client.util.math does not exist
+  import net.minecraft.client.util.math.MatrixStack;
+                                       ^
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\HitParticleRenderer.java:8: error: package net.minecraft.entity does not exist
+  import net.minecraft.entity.Entity;
+                             ^
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\HitParticleRenderer.java:9: error: package net.minecraft.util.math does not exist
+  import net.minecraft.util.math.Vec3d;
+                                ^
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\TargetHUD.java:4: error: package net.minecraft.entity does not exist
+  import net.minecraft.entity.Entity;
+                             ^
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\TargetHUD.java:5: error: package net.minecraft.entity does not exist
+  import net.minecraft.entity.LivingEntity;
+                             ^
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\TargetHUD.java:6: error: package net.minecraft.entity.player does not exist
+  import net.minecraft.entity.player.PlayerEntity;
+                                    ^
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\TargetHUD.java:7: error: package net.minecraft.util.hit does not exist
+  import net.minecraft.util.hit.EntityHitResult;
+                               ^
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\TargetHUD.java:8: error: package net.minecraft.util.hit does not exist
+  import net.minecraft.util.hit.HitResult;
+                               ^
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\TargetHUD.java:9: error: package net.minecraft.util.math does not exist
+  import net.minecraft.util.math.Vec3d;
+                                ^
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\TrajectoryRenderer.java:5: error: package net.minecraft.entity.projectile does not exist
+  import net.minecraft.entity.projectile.ProjectileEntity;
+                                        ^
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\TrajectoryRenderer.java:7: error: package net.minecraft.entity.player does not exist
+  import net.minecraft.entity.player.PlayerEntity;
+                                    ^
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\client\visual\TrajectoryRenderer.java:8: error: package net.minecraft.util.math does not exist
+  import net.minecraft.util.math.Vec3d;
+                                ^
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\mixin\ClientPlayerInteractionMixin.java:4: error: package net.minecraft.client.network does not exist
+  import net.minecraft.client.network.ClientPlayerInteractionManager;
+                                     ^
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\mixin\ClientPlayerInteractionMixin.java:5: error: package net.minecraft.entity does not exist
+  import net.minecraft.entity.Entity;
+                             ^
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\mixin\ClientPlayerInteractionMixin.java:6: error: package net.minecraft.entity does not exist
+  import net.minecraft.entity.LivingEntity;
+                             ^
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\mixin\ClientPlayerInteractionMixin.java:7: error: package net.minecraft.util.math does not exist
+  import net.minecraft.util.math.BlockPos;
+                                ^
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\mixin\ClientPlayerInteractionMixin.java:8: error: package net.minecraft.util.math does not exist
+  import net.minecraft.util.math.Vec3d;
+                                ^
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\mixin\WorldRendererMixin.java:4: error: package net.minecraft.client.render does not exist
+  import net.minecraft.client.render.WorldRenderer;
+                                    ^
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\mixin\WorldRendererMixin.java:5: error: package net.minecraft.client.render does not exist
+  import net.minecraft.client.render.Camera;
+                                    ^
+  C:\Users\╨Р╨╗╨╡╨║╤Б╨╡╨╣\PulseVisuals\src\main\java\com\pulse\visuals\mixin\WorldRendererMixin.java:6: error: package net.minecraft.client.util.math does not exist
+  import net.minecraft.client.util.math.MatrixStack;
+                                       ^
+  80 errors
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to get full insights.
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.14.4/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 4s
+2 actionable tasks: 2 executed
+PS C:\Users\Алексей\PulseVisuals> 
